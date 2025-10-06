@@ -1,8 +1,6 @@
 "use client";
 
 import React from "react";
-
-// ❌ Missing file hataya gaya
 // import { someFunction } from '../actions'
 
 export default function RegisterPage() {

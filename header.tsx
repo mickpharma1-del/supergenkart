@@ -1,11 +1,6 @@
 import React from "react";
-
-// ❌ Missing logo.tsx hataya gaya
-// import Logo from "../icons/logo";
-
-function Logo() {
-  return <span style={{ fontWeight: "bold" }}>SuperGenKart</span>;
-}
+import Logo from "../icons/logo";
+import Skeleton from "../ui/skeleton";
 
 export default function Header() {
   return (
@@ -21,13 +16,10 @@ export default function Header() {
     >
       <Logo />
       <nav>
-        <a href="/" style={{ color: "#fff", marginRight: "1rem" }}>
-          Home
-        </a>
-        <a href="/register" style={{ color: "#fff" }}>
-          Register
-        </a>
+        <a href="/" style={{ color: "#fff", marginRight: "1rem" }}>Home</a>
+        <a href="/register" style={{ color: "#fff" }}>Register</a>
       </nav>
+      <Skeleton />
     </header>
   );
 }
